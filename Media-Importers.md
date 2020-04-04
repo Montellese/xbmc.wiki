@@ -27,9 +27,6 @@ The add-on media importer is written in [C++](https://github.com/Montellese/xbmc
 * Can define provider specific settings
 * Can provide import specific settings
 
-### Missing features
-TODO
-
 ### kodi.mediaimporter extension point
 See [kodi.mediaimporter](https://github.com/Montellese/xbmc/wiki/kodi.mediaimporter-extension-point) for a detailed documentation of the new extension point for add-ons.
 
