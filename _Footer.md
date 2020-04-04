@@ -1,1 +1,1 @@
-Media Import: [Wiki](https://github.com/Montellese/xbmc/wiki/Media-Import) | [Issues](https://github.com/Montellese/xbmc/issues?q=is%3Aopen+is%3Aissue+label%3A%22Component%3A+Media+Import%22) | [Discussion](https://forum.kodi.tv/showthread.php?tid=224794)
+Media Import:  [Wiki](Media-Import)  |  [Issues](https://github.com/Montellese/xbmc/issues?q=is%3Aopen+is%3Aissue+label%3A%22Component%3A+Media+Import%22)  |  [Discussion](https://forum.kodi.tv/showthread.php?tid=224794)

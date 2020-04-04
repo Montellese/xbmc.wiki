@@ -1,5 +1,14 @@
 This page describes existing and potential media importers capable of importing media items from a specific provider.
 
+- [Kodi core importers](#kodi-core-importers)
+  - [UPnP media importer](#upnp-media-importer)
+    - [Features](#features)
+    - [Missing features](#missing-features)
+  - [Add-on media importer](#add-on-media-importer)
+    - [Features](#features-1)
+    - [kodi.mediaimporter extension point](#kodimediaimporter-extension-point)
+    - [Available media importer add-ons](#available-media-importer-add-ons)
+
 # Kodi core importers
 The following importers are part of Kodi core:
 
@@ -28,7 +37,7 @@ The add-on media importer is written in [C++](https://github.com/Montellese/xbmc
 * Can provide import specific settings
 
 ### kodi.mediaimporter extension point
-See [kodi.mediaimporter](https://github.com/Montellese/xbmc/wiki/kodi.mediaimporter-extension-point) for a detailed documentation of the new extension point for add-ons.
+See [kodi.mediaimporter](kodi.mediaimporter-extension-point) for a detailed documentation of the new extension point for add-ons.
 
 ### Available media importer add-ons
 The following media importer add-ons are available:

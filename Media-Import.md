@@ -1,5 +1,13 @@
 The following pages describe the architecture and design of the media import feature being developped by Montellese.
 
+- [The idea and goal](#the-idea-and-goal)
+- [Glossary](#glossary)
+- [Use Cases](#use-cases)
+- [Architecture and Design](#architecture-and-design)
+- [Media Importers](#media-importers)
+- [Status and Progress](#status-and-progress)
+- [Feature Requests and Bugs](#feature-requests-and-bugs)
+
 # The idea and goal
 The basic idea behind media import is to have a defined way of importing media items from external sources into the Kodi library. Right now the content part of Kodi is split into libraries and plugins. There are even plugins which completely re-write Kodi's library to display media items available on external sources. The problem with these approaches is that users either has to manually switch between his libraries and plugins in Kodi's user interface or has to choose between either using a local library or a library containing only media items imported from external sources. This is where media import comes into play to combine media items from different external sources in the existing Kodi libraries.
 
@@ -24,13 +32,13 @@ The following terms are used throughout the documentation:
 |Importer|An importer knows how to import media items from a specific source / provider|
 
 # Use Cases
-See [Use Cases](https://github.com/Montellese/xbmc/wiki/Use-Cases)
+See [Use Cases](Use-Cases)
 
 # Architecture and Design
-See [Architecture and Design](https://github.com/Montellese/xbmc/wiki/Architecture-and-Design)
+See [Architecture and Design](Architecture-and-Design)
 
 # Media Importers
-See [Media Importers](https://github.com/Montellese/xbmc/wiki/Media-Importers)
+See [Media Importers](Media-Importers)
 
 # Status and Progress
 The media import feature has been in development since 2013 with periods of high and low (down to no) activity. Recently (in 2019) a lot of progress has been made.
