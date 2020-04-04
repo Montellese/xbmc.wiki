@@ -31,25 +31,25 @@ This tag expects the path to the settings XML file for registered imports.
 # Python API
 TODO
 
-# xbmcmediaimporter module
+## xbmcmediaimporter module
 TODO
 
-## MediaProvider
+### MediaProvider
 TODO
 
-## MediaImport
+### MediaImport
 TODO
 
-## Observer
+### Observer
 TODO
 
-# xbmc module
+## xbmc module
 TODO
 
-## ListItem
+### ListItem
 TODO
 
-## Settings
+### Settings
 TODO
 
 # Discovery service
