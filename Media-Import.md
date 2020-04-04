@@ -12,6 +12,17 @@ And all of that without having to choose between one or the other.
 
 Another example would be to use one Kodi installation as the "master" and other Kodi installations as "slaves" by directly importing media items from the Kodi "master" installation into the Kodi "slave" installations without the need of a central MySQL database. It would even be possible to choose a distributed approach where all Kodi installations contain media items in their local library and combine them with the media items from the other Kodi installations so that in the end all Kodi installations have all local and remote media items in their local libraries.
 
+# Glossary
+The following terms are used throughout the documentation:
+|Term|Description|
+|---|---|
+|Media type|Type of media e.g. movie, tvshow, seasion, episode, ...|
+|Media item|Item with a specific media type|
+|Library|A library contains media items with their metadata in Kodi|
+|Source / Provider|A source where media items are stored and can be retrieved from|
+|Import|Belongs to a source / provider and limits the media items to a group of media types (e.g. movies or tvshows/seasons/episodes)|
+|Importer|An importer knows how to import media items from a specific source / provider|
+
 # Use Cases
 See [Use Cases](https://github.com/Montellese/xbmc/wiki/Use-Cases)
 
