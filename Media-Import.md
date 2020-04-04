@@ -24,4 +24,7 @@ TODO
 # Status and Progress
 The media import feature has been in development since 2013 with periods of high and low (down to no) activity. Recently (in 2019) a lot of progress has been made.
 
-Status and progress are periodically reported at https://forum.kodi.tv/showthread.php?tid=224794 which also contains the latest test builds for several platforms.
+Status and progress are periodically reported at the [Kodi forum](https://forum.kodi.tv/showthread.php?tid=224794) which also contains the latest test builds for several platforms.
+
+# Feature Requests and Bugs
+Feature Requests and Bugs are tracked as [Github issues](https://github.com/Montellese/xbmc/issues?q=is%3Aopen+is%3Aissue+label%3A%22Component%3A+Media+Import%22).
