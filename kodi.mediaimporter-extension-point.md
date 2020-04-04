@@ -27,3 +27,36 @@ This tag expects the path to the settings XML file for registered providers.
 
 ### `<importsettings>`
 This tag expects the path to the settings XML file for registered imports.
+
+# Python API
+TODO
+
+# xbmcmediaimporter module
+TODO
+
+## MediaProvider
+TODO
+
+## MediaImport
+TODO
+
+## Observer
+TODO
+
+# xbmc module
+TODO
+
+## ListItem
+TODO
+
+## Settings
+TODO
+
+# Discovery service
+The discovery service doesn't have to implement any strict interface. It must be written as a service and use `xbmc.Monitor` to detect when the service must be terminated.
+
+# Library script
+TODO
+
+# Observer service
+TODO
