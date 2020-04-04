@@ -55,6 +55,8 @@ TODO
 # Discovery service
 The discovery service doesn't have to implement any strict interface. It must be written as a service and use `xbmc.Monitor` to detect when the service must be terminated.
 
+TODO
+
 # Library script
 TODO
 
