@@ -13,13 +13,13 @@ And all of that without having to choose between one or the other.
 Another example would be to use one Kodi installation as the "master" and other Kodi installations as "slaves" by directly importing media items from the Kodi "master" installation into the Kodi "slave" installations without the need of a central MySQL database. It would even be possible to choose a distributed approach where all Kodi installations contain media items in their local library and combine them with the media items from the other Kodi installations so that in the end all Kodi installations have all local and remote media items in their local libraries.
 
 # Use Cases
-TODO
+See [Use Cases](https://github.com/Montellese/xbmc/wiki/Use-Cases)
 
 # Architecture and Design
-TODO
+See [Architecture and Design](https://github.com/Montellese/xbmc/wiki/Architecture-and-Design)
 
 # Media Importers
-TODO
+See [Media Importers](https://github.com/Montellese/xbmc/wiki/Media-Importers)
 
 # Status and Progress
 The media import feature has been in development since 2013 with periods of high and low (down to no) activity. Recently (in 2019) a lot of progress has been made.
