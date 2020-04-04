@@ -27,4 +27,4 @@ The media import feature has been in development since 2013 with periods of high
 Status and progress are periodically reported at the [Kodi forum](https://forum.kodi.tv/showthread.php?tid=224794) which also contains the latest test builds for several platforms.
 
 # Feature Requests and Bugs
-Feature Requests and Bugs are tracked as [Github issues](https://github.com/Montellese/xbmc/issues?q=is%3Aopen+is%3Aissue+label%3A%22Component%3A+Media+Import%22).
+Feature requests and bugs are tracked as [Github issues](https://github.com/Montellese/xbmc/issues?q=is%3Aopen+is%3Aissue+label%3A%22Component%3A+Media+Import%22).
