@@ -41,5 +41,8 @@ See [kodi.mediaimporter](kodi.mediaimporter-extension-point) for a detailed docu
 
 ### Available media importer add-ons
 The following media importer add-ons are available:
-* [mediaimporter.emby](https://github.com/Montellese/mediaimporter.emby) supports importing media items from Emby / Jellyfin servers
-* [mediaimporter.plex](https://github.com/Montellese/mediaimporter.plex) supports importing media items from Plex Media Servers
+* **mediaimporter.emby** - supports importing media items from Emby / Jellyfin servers.  
+         [Source Code](https://github.com/Montellese/mediaimporter.emby)  
+         [Setup Instructions](https://github.com/Montellese/xbmc/wiki/Emby-or-Jellyfin-Media-Importer)
+* **mediaimporter.plex** - supports importing media items from Plex  Media Servers.  
+         [Source Code](https://github.com/Montellese/mediaimporter.plex)
