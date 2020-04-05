@@ -1,7 +1,7 @@
 Install the [Latest Build](https://forum.kodi.tv/showthread.php?tid=224794&pid=2934392#pid2934392).
 The MediaImport Repo is Installed but disabled. To enable..
 
-*** Settings>Addons>My Addons>Addon Repository>repository.mediaimport>enable
+*** Settings>Addons>My Addons>Addon Repository>repository.mediaimport>enable***
 * Settings>Addons>Install from Respository>repository.mediaimport>mediaimport.emby
 
     There are no settings for the addon itself so there is nothing to configure there.
