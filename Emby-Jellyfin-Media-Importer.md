@@ -8,7 +8,7 @@ The MediaImport Repo is Installed but disabled. To enable..
 Now go to 
 * Settings>Media Sources>All Media Providers/Active Media Providers (Either should work).
     You should see your server here, sign in.
-    If not, choose Add Provider…, then choose ‘EMBY’, and add the URL of your server (http(s)://ipaddress:port)
+    If not, choose Add Provider…, then choose **EMBY**, and add the URL of your server (http(s)://ipaddress:port)
 
     If your server is found, a dialog will pop up allowing you to enter and test your credentials. Do so and click ok.
 
