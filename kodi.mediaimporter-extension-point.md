@@ -41,6 +41,7 @@ The add-on importer provided by Kodi core requires add-ons to implement the `kod
       - [Loading settings](#loading-settings)
   - [`xbmcgui` module](#xbmcgui-module)
     - [Player](#player)
+- [Info Labels](#info-labels)
 
 # addon.xml
 To implement the `kodi.mediaimporter` extension point an add-on must contain the following definition in `addon.xml`:
@@ -357,3 +358,11 @@ The common use case of loading settings usually consists of the following workfl
 |Method|Return Type|Description|
 |---|---|---|
 |`getPlayingItem()`|`ListItem`|Returns the currently playing item or throws a `PlayerException` if nothing is playing.|
+
+# Info Labels
+The following info labels have been added to Kodi core and can be used by skins and for context menu items:
+|Info Label|Type|Description|
+|---|---|---|
+|`ListItem.IsEnabled`|`bool`|Whether the `ListItem` is enabled or not.<br>A `ListItem` is enabled if it is a local item or if its `MediaProvider` and `MediaImport` are active and ready.|
+|`ListItem.IsImported`|`bool`|Whether the `ListItem` is imported or not.|
+|`ListItem.MediaImporter`|`string`|If thie `ListItem` is imported this returns the unique identifier of the media importer used for importing the `ListItem`.|
