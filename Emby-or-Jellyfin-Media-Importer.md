@@ -18,6 +18,7 @@ The MediaImport Repo is Installed but disabled.
       * If authenticated, your server will now appear as a provider after the dialog closes. 
 
 **Add Your Libraries (Imports)**  
+
 You should see the media types available there.  
    * Choose one, a dialog should pop up which allows you to choose what libraries are imported and synchronized.
    * The default is All, for importing all libraries of that media type.  
