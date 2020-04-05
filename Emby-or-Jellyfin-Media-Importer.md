@@ -1,4 +1,4 @@
-Install the [Latest Build](https://forum.kodi.tv/showthread.php?tid=224794&pid=2934392#pid2934392).
+Install the [Latest Kodi Build](https://forum.kodi.tv/showthread.php?tid=224794&pid=2934392#pid2934392).
 The MediaImport Repo is Installed but disabled.
 
 **Enable Repo**
