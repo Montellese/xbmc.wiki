@@ -1,17 +1,12 @@
 Install the [Latest Build](https://forum.kodi.tv/showthread.php?tid=224794&pid=2934392#pid2934392).
 The MediaImport Repo is Installed but disabled. To enable..
 
-    Settings>Addons>My Addons>Addon Repository>repository.mediaimport>enable
+* Settings>Addons>My Addons>Addon Repository>repository.mediaimport>enable
+* Settings>Addons>Install from Respository>repository.mediaimport>mediaimport.emby
 
-Install from Respository
-
-    repository.mediaimport
-    mediaimport.emby
     There are no settings for the addon itself so there is nothing to configure there.
-
 Now go to 
 * Settings>Media Sources>All Media Providers/Active Media Providers (Either should work).
-
     You should see your server here, sign in.
     If not, choose Add Provider…, then choose ‘EMBY’, and add the URL of your server (http(s)://ipaddress:port)
 
@@ -26,7 +21,6 @@ Choose it and choose Add Imports… .
     Choose one, a dialog should pop up which allows you to choose what libraries are imported and synchronized.
 
     The default is All, for importing all libraries of that media type.
-
     However, the setting can be changed to choose, enabling you to select which libraries are imported from the multiselect dialog that appears.
 
     Having selected your library, or libraries, choose Ok.
