@@ -3,6 +3,7 @@ The add-on importer provided by Kodi core requires add-ons to implement the `kod
 - [addon.xml](#addonxml)
   - [`<extension>`](#extension)
     - [`<canlookupprovider>`](#canlookupprovider)
+    - [`<automaticallyaddasprovider>`](#automaticallyaddasprovider)
     - [`<providersettings>`](#providersettings)
     - [`<importsettings>`](#importsettings)
 - [Discovery service](#discovery-service)
@@ -46,10 +47,13 @@ The add-on importer provided by Kodi core requires add-ons to implement the `kod
 # addon.xml
 To implement the `kodi.mediaimporter` extension point an add-on must contain the following definition in `addon.xml`:
 ```xml
-<extension point="kodi.mediaimporter" protocol="<PROTOCOL>" discovery="<DISCOVERY SCRIPT>" library="<IMPORTER SCRIPT>" observer="<OBSERVER SCRIPT>">
-    <canlookupprovider>true</canlookupprovider>
+<extension point="kodi.mediaimporter" discovery="<DISCOVERY SCRIPT>" library="<IMPORTER SCRIPT>" observer="<OBSERVER SCRIPT>">
+    <canlookupprovider protocol="<PROTOCOL>">true</canlookupprovider>
+    <automaticallyaddasprovider>
+        <supportedmediatypes>movies musicvideos tvshows seasons episodes</supportedmediatypes>
+    </automaticallyaddasprovider>
     <providersettings>providersettings.xml</providersettings>
-    <importsettings>importsettings.xml</importsettings>
+    <importsettings prepare="false">importsettings.xml</importsettings>
 </extension>
 ```
 
@@ -57,19 +61,27 @@ To implement the `kodi.mediaimporter` extension point an add-on must contain the
 |Attribute|Description|Example|
 |---|---|---|
 |`point`|Must be `"kodi.mediaimporter"`||
-|`protocol`|Shown to the user when he wants to manually add a provider.|Emby|
 |`discovery`|Service script executed to discover and track providers.|discovery.py|
 |`library`|Script executed with different actions to import media items.|library.py|
 |`observer`|Service script executed to observe registered providers for changes to imported media items.|observer.py|
 
 ### `<canlookupprovider>`
-This tag expects a boolean value (`true` or `false`) and tells Kodi whether the media importer implementation supports manually looking up providers.
+This tag expects a boolean value (`true` or `false`) and tells Kodi whether the media importer implementation supports manually looking up providers using the `discoverprovider` and `lookupprovider` actions / endpoints.
+
+An optional `protocol` attribute can be provided (defaults to the add-on's name) which is shown to the user when he wants to manually add a provider.
+
+### `<automaticallyaddasprovider>`
+If this tag is present and contains the `<supportedmediatypes>` sub-tag containing at least one valid media type Kodi will automatically add a (new) media provider with the add-ons details (ID, name, icon) and the media types from `<supportedmediatypes>` as the possible media types to import.
 
 ### `<providersettings>`
 This tag expects the path to the settings XML file for registered providers.
 
+An optional `prepare` attribute can be provided (defaults to `true`) which indicates whether Kodi should execute the `loadprovidersettings` or not.
+
 ### `<importsettings>`
 This tag expects the path to the settings XML file for registered imports.
+
+An optional `prepare` attribute can be provided (defaults to `true`) which indicates whether Kodi should execute the `loadimportsettings` or not.
 
 # Discovery service
 The discovery service doesn't have to implement any strict interface. It must be written as a service and use `xbmc.Monitor` to detect when the service must be terminated.
@@ -98,21 +110,21 @@ The actual action / endpoint to execute is provided as the path component of the
 
 ### Defined by Kodi
 The following actions are defined and executed by Kodi:
-|Action|Description|Additional Arguments|
-|---|---|---|
-|`discoverprovider`|Ask the user for details (e.g. a URL) to discover a new provider. The discovered provider must not be fully accessible (e.g. user authentication) yet. The media importer add-on must have collected enough information to be able to lookup and communicate with the discovered provider.|-|
-|`lookupprovider`|Try to lookup and communicate with the given provider.|-|
-|`canimport`|Tell Kodi whether the media importer add-on is capable of importing media items from the given path.|`path`|
-|`isproviderready`|Tell Kodi whether the available `MediaProvider` is ready for importing media items. This includes all required access (e.g. user authentication) to the provider.|-|
-|`isimportready`|Tell Kodi whether the available `MediaImport` is ready for importing media items. This includes all required access to the provider and import specific configuration.|-|
-|`loadprovidersettings`|Load the `Settings` of the available `MediaProvider`.|-|
-|`loadimportsettings`|Load the `Settings` of the available `MediaImport`.|-|
-|`canupdatemetadataonprovider`|Tell Kodi whether the media importer add-on supports updating metadata of imported media items on the provider.|-|
-|`canupdateplaycountonprovider`|Tell Kodi whether the media importer add-on supports updating the playcount of imported media items on the provider.|-|
-|`canupdatelastplayedonprovider`|Tell Kodi whether the media importer add-on supports updating the last played date of imported media items on the provider.|-|
-|`canupdateresumepositiononprovider`|Tell Kodi whether the media importer add-on supports updating the resume point of imported media items on the provider.|-|
-|`import`|Import media items of the given [media type](#media-types) from the available `MediaImport`.|`path`, `mediatypes` or `mediatypes[]`|
-|`updateonprovider`|Update the metadata and / or playback related properties of the available media item on the available `MediaProvider`.|-|
+|Action|Required|Description|Additional Arguments|
+|---|---|---|---|
+|`discoverprovider`|If `<canlookupprovider>` is `true`.|Ask the user for details (e.g. a URL) to discover a new provider. The discovered provider must not be fully accessible (e.g. user authentication) yet. The media importer add-on must have collected enough information to be able to lookup and communicate with the discovered provider.|-|
+|`lookupprovider`|If `<canlookupprovider>` is `true`.|Try to lookup and communicate with the given provider.|-|
+|`canimport`|Yes|Tell Kodi whether the media importer add-on is capable of importing media items from the given path.|`path`|
+|`isproviderready`|Yes|Tell Kodi whether the available `MediaProvider` is ready for importing media items. This includes all required access (e.g. user authentication) to the provider.|-|
+|`isimportready`|Yes|Tell Kodi whether the available `MediaImport` is ready for importing media items. This includes all required access to the provider and import specific configuration.|-|
+|`loadprovidersettings`|If `<providersettings prepare="true">` or `prepare` is omitted.|Load the `Settings` of the available `MediaProvider`.|-|
+|`loadimportsettings`|If `<importsettings prepare="true">` or `prepare` is omitted.|Load the `Settings` of the available `MediaImport`.|-|
+|`canupdatemetadataonprovider`|Yes|Tell Kodi whether the media importer add-on supports updating metadata of imported media items on the provider.|-|
+|`canupdateplaycountonprovider`|Yes|Tell Kodi whether the media importer add-on supports updating the playcount of imported media items on the provider.|-|
+|`canupdatelastplayedonprovider`|Yes|Tell Kodi whether the media importer add-on supports updating the last played date of imported media items on the provider.|-|
+|`canupdateresumepositiononprovider`|Yes|Tell Kodi whether the media importer add-on supports updating the resume point of imported media items on the provider.|-|
+|`import`|Yes|Import media items of the given [media type](#media-types) from the available `MediaImport`.|`path`, `mediatypes` or `mediatypes[]`|
+|`updateonprovider`|If `canupdatemetadataonprovider`, `canupdateplaycountonprovider`, `canupdatelastplayedonprovider` or `canupdateresumepositiononprovider` returns `True`.|Update the metadata and / or playback related properties of the available media item on the available `MediaProvider`.|-|
 
 ### Defined by the add-on
 Using features of the [Settings](#settings) class for `MediaProvider`s and `MediaImport`s it is possible to define custom actions / endpoints.
