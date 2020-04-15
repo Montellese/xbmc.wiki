@@ -25,6 +25,23 @@ The UPnP media importer is written in [C++](https://github.com/Montellese/xbmc/b
 * Cannot provide changesets of imported media items
 * Cannot update metadata on the provider
 
+### Instructions
+**Used as Server Only**
+   * Settings>Services>UPnP/DLNA
+        * Enable UPnP Support - **Enable**
+   
+**Used as Client or as Client & Server**   
+   * Settings>Settings>UPnP/DLNA  
+        * Enable UPnP Support - **Enable** *(for Server and Client)*  
+        * Import Media Items from UPnP Servers - **Enable**  *(for Client Only)*   
+
+   * Settings>Media Sources  
+        * All Media Providers or Active Media Providers (Either should work).  
+            * You should see your UPnP Server here, select it  
+            * Choose **Add Imports**,  
+               * Select the desired media type, and confirm options on Import Dialog
+	          * Repeat as required  
+
 ##  Add-on media importer
 The add-on media importer is written in [C++](https://github.com/Montellese/xbmc/blob/media_import_rebase_20200315/xbmc/media/import/importers/AddonMediaImporter.h) and is part of Kodi core. It provides a new extension point `kodi.mediaimporter` for add-ons and therefore allows developers to write completely new media importers as add-ons. The add-on media importer supports several features while most of them are optional.
 
