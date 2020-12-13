@@ -38,6 +38,7 @@ If the links don't work anymore please go to the [official discussion](https://f
 # Changelog
 ## October 8 2020
 * Rebased onto [Kodi Matrix Alpha 2](https://github.com/Montellese/xbmc/tree/media_import_19.0a2-Matrix)
+
 ## May 31 2020
 * Rebased onto [139b2af53d1856cb62c8207d66202a3d436b5b2b](https://github.com/xbmc/xbmc/commit/139b2af53d1856cb62c8207d66202a3d436b5b2b)
 * Fixed "Reset resume point" context menu action
