@@ -5,6 +5,7 @@ If the links don't work anymore please go to the [official discussion](https://f
 - [Instructions](#instructions)
 - [Downloads](#downloads)
 - [Changelog](#changelog)
+  - [October 8 2020](#oct-8-2020)
   - [May 31 2020](#may-31-2020)
   - [April 11 2020](#april-11-2020)
   - [March 25 2020](#march-25-2020)
@@ -17,13 +18,13 @@ If the links don't work anymore please go to the [official discussion](https://f
 
 # Instructions
 
-:warning: **These builds are based on Kodi Matrix pre-Alpha and are considered unstable**
+:warning: **These builds are based on Kodi Matrix Alpha and are considered unstable**
 
 :warning: **If you ran a previous version of this test build you need to delete your MyVideosXX.db**
 
 # Downloads
 * Build date: October 08 2020
-* [Source code](https://github.com/Montellese/xbmc/tree/media_import_rebase_20200531)
+* [Source code](https://github.com/Montellese/xbmc/tree/media_import_19.0a2-Matrix)
 
 |Platform|Architectures|
 |---|---|
