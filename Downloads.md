@@ -28,8 +28,8 @@ If the links don't work anymore please go to the [official discussion](https://f
 |Platform|Architectures|
 |---|---|
 |![Windows](images/platforms/windows.png)|~x86~ / [x64](http://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20201008-7a0563a7-media_import_19.0a2-Matrix-x64.exe)|
-|![Android](images/platforms/android.png)|[ARMv7a](http://mirrors.kodi.tv/test-builds/android/arm/kodi-20200603-47d39f62-media_import_rebase_20200531-armeabi-v7a.apk) / [ARM64v8a](http://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20201008-7a0563a7-media_import_19.0a2-Matrix-arm64-v8a.apk)|
-|![Apple](images/platforms/apple.png)|[OSX](http://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20201008-7a0563a7-media_import_19.0a2-Matrix-x86_64.dmg) / [iOS ARM64](http://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20201008-7a0563a7-media_import_19.0a2-Matrix-ios64.deb) / [tvOS](http://mirrors.kodi.tv/test-builds/darwin/tvos/kodi-20200603-47d39f62-media_import_rebase_20200531-tvos.deb)|
+|![Android](images/platforms/android.png)|~ARMv7a~ / [ARM64v8a](http://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20201008-7a0563a7-media_import_19.0a2-Matrix-arm64-v8a.apk)|
+|![Apple](images/platforms/apple.png)|[OSX](http://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20201008-7a0563a7-media_import_19.0a2-Matrix-x86_64.dmg) / [iOS ARM64](http://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20201008-7a0563a7-media_import_19.0a2-Matrix-ios64.deb) / ~tvOS~ |
 |![LibreELEC](images/platforms/libreelec.png)| ~RPi~ / ~RPi2~ / ~RPi4~ / ~Generic~ *|
 
 \* Thanks [@Milhouse](https://github.com/MilhouseVH/) for the LibreELEC builds.
