@@ -22,14 +22,14 @@ If the links don't work anymore please go to the [official discussion](https://f
 :warning: **If you ran a previous version of this test build you need to delete your MyVideosXX.db**
 
 # Downloads
-* Build date: April 11 2020
+* Build date: October 08 2020
 * [Source code](https://github.com/Montellese/xbmc/tree/media_import_rebase_20200531)
 
 |Platform|Architectures|
 |---|---|
-|![Windows](images/platforms/windows.png)|[x86](http://mirrors.kodi.tv/test-builds/windows/win32/KodiSetup-20200603-47d39f62-media_import_rebase_20200531-x86.exe) / [x64](http://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20200603-47d39f62-media_import_rebase_20200531-x64.exe)|
-|![Android](images/platforms/android.png)|[ARMv7a](http://mirrors.kodi.tv/test-builds/android/arm/kodi-20200603-47d39f62-media_import_rebase_20200531-armeabi-v7a.apk) / [ARM64v8a](http://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20200603-47d39f62-media_import_rebase_20200531-arm64-v8a.apk)|
-|![Apple](images/platforms/apple.png)|[OSX](http://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20200603-47d39f62-media_import_rebase_20200531-x86_64.dmg) / [iOS ARM64](http://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20200603-47d39f62-media_import_rebase_20200531-ios64.deb) / [tvOS](http://mirrors.kodi.tv/test-builds/darwin/tvos/kodi-20200603-47d39f62-media_import_rebase_20200531-tvos.deb)|
+|![Windows](images/platforms/windows.png)|[x86](http://mirrors.kodi.tv/test-builds/windows/win32/KodiSetup-20200603-47d39f62-media_import_rebase_20200531-x86.exe) / [x64](http://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20201008-7a0563a7-media_import_19.0a2-Matrix-x64.exe)|
+|![Android](images/platforms/android.png)|[ARMv7a](http://mirrors.kodi.tv/test-builds/android/arm/kodi-20200603-47d39f62-media_import_rebase_20200531-armeabi-v7a.apk) / [ARM64v8a](http://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20201008-7a0563a7-media_import_19.0a2-Matrix-arm64-v8a.apk)|
+|![Apple](images/platforms/apple.png)|[OSX](http://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20201008-7a0563a7-media_import_19.0a2-Matrix-x86_64.dmg) / [iOS ARM64](http://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20201008-7a0563a7-media_import_19.0a2-Matrix-ios64.deb) / [tvOS](http://mirrors.kodi.tv/test-builds/darwin/tvos/kodi-20200603-47d39f62-media_import_rebase_20200531-tvos.deb)|
 |![LibreELEC](images/platforms/libreelec.png)| ~RPi~ / ~RPi2~ / ~RPi4~ / ~Generic~ *|
 
 \* Thanks [@Milhouse](https://github.com/MilhouseVH/) for the LibreELEC builds.
