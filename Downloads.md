@@ -5,6 +5,7 @@ If the links don't work anymore please go to the [official discussion](https://f
 - [Instructions](#instructions)
 - [Downloads](#downloads)
 - [Changelog](#changelog)
+  - [Kodi v19 Beta 2](#octJan-2-2021)
   - [October 8 2020](#oct-8-2020)
   - [May 31 2020](#may-31-2020)
   - [April 11 2020](#april-11-2020)
@@ -28,14 +29,16 @@ If the links don't work anymore please go to the [official discussion](https://f
 
 |Platform|Architectures|
 |---|---|
-|![Windows](images/platforms/windows.png)|~x86~ / [x64](http://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20201008-7a0563a7-media_import_19.0a2-Matrix-x64.exe)|
-|![Android](images/platforms/android.png)|[ARMv7a](http://mirrors.kodi.tv/test-builds/android/arm/kodi-20201008-7a0563a7-media_import_19.0a2-Matrix-armeabi-v7a.apk) / [ARM64v8a](http://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20201008-7a0563a7-media_import_19.0a2-Matrix-arm64-v8a.apk)|
-|![Apple](images/platforms/apple.png)|[OSX](http://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20201008-7a0563a7-media_import_19.0a2-Matrix-x86_64.dmg) / [iOS ARM64](http://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20201008-7a0563a7-media_import_19.0a2-Matrix-ios64.deb) / ~tvOS~ |
+|![Windows](images/platforms/windows.png)|~x86~ / [x64](http://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20210102-3c57403e-media_import_19.0b2-Matrix-x64.exe)|
+|![Android](images/platforms/android.png)|[ARMv7a](http://mirrors.kodi.tv/test-builds/android/arm/kodi-20210102-3c57403e-media_import_19.0b2-Matrix-armeabi-v7a.apk) / [ARM64v8a](http://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20210102-3c57403e-media_import_19.0b2-Matrix-arm64-v8a.apk)|
+|![Apple](images/platforms/apple.png)|[OSX](http://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20210102-3c57403e-media_import_19.0b2-Matrix-x86_64.dmg) / [iOS ARM64](http://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20210102-3c57403e-media_import_19.0b2-Matrix-ios64.deb) / ~tvOS~ |
 |![LibreELEC](images/platforms/libreelec.png)| ~RPi~ / ~RPi2~ / ~RPi4~ / ~Generic~ *|
 
 \* Thanks [@Milhouse](https://github.com/MilhouseVH/) for the LibreELEC builds.
 
 # Changelog
+## Kodi v19 Beta 2
+* Rebased onto [Kodi Matrix Beta 2](https://github.com/Montellese/xbmc/tree/media_import_19.0b2-Matrix)
 ## October 8 2020
 * Rebased onto [Kodi Matrix Alpha 2](https://github.com/Montellese/xbmc/tree/media_import_19.0a2-Matrix)
 
