@@ -24,7 +24,7 @@ If the links don't work anymore please go to the [official discussion](https://f
 :warning: **If you ran a previous version of this test build you need to delete your MyVideosXX.db**
 
 # Downloads
-* Build date: October 08 2020
+* Build date: January 2 2021
 * [Source code](https://github.com/Montellese/xbmc/tree/media_import_19.0b2-Matrix)
 
 |Platform|Architectures|
