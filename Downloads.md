@@ -6,7 +6,7 @@ If the links don't work anymore please go to the [official discussion](https://f
 - [Downloads](#downloads)
 - [Changelog](#changelog)
   - [Kodi v19 Beta 2](#octJan-2-2021)
-  - [October 8 2020](#oct-8-2020)
+  - [October 8 2020](#october-8-2020)
   - [May 31 2020](#may-31-2020)
   - [April 11 2020](#april-11-2020)
   - [March 25 2020](#march-25-2020)
