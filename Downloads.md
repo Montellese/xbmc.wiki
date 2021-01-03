@@ -25,7 +25,7 @@ If the links don't work anymore please go to the [official discussion](https://f
 
 # Downloads
 * Build date: October 08 2020
-* [Source code](https://github.com/Montellese/xbmc/tree/media_import_19.0a2-Matrix)
+* [Source code](https://github.com/Montellese/xbmc/tree/media_import_19.0b2-Matrix)
 
 |Platform|Architectures|
 |---|---|
