@@ -32,7 +32,7 @@ If the links don't work anymore please go to the [official discussion](https://f
 * Settings>Addons>Install from Respository>repository.mediaimport>mediaimport.emby/mediaimport.plex
      * NB. There are no settings for the addon itself so there is nothing to configure there._
 
-**Add Your Emby/Jellyfin/Plex Server (Media Provider)**
+**Add Your Media Provider** (Emby/Jellyfin/Plex Server)
 * Settings>Media Sources>All Media Providers or  Active Media Providers (Either should work).  
 * You should see your server here, sign in and follow instructions in ***Add Libraries (Imports)*** below.
   
@@ -41,7 +41,7 @@ If the links don't work anymore please go to the [official discussion](https://f
       * If your server is found, a dialog will pop up allowing you to enter and test your credentials.          
       * If authenticated, your server will now appear as a provider after the dialog closes. 
 
-**Add Your Libraries (Imports)**  
+**Add Your Imports** (Libraries from your server)  
 
 You should see the media types available there.  
    * Choose one, a dialog should pop up which allows you to choose what libraries are imported and synchronized.
