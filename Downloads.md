@@ -19,9 +19,44 @@ If the links don't work anymore please go to the [official discussion](https://f
 
 # Instructions
 
-:warning: **These builds are based on Kodi Matrix Alpha and are considered unstable**
+:warning: **These builds are based on Kodi Matrix Beta and are considered unstable**
 
 :warning: **If you ran a previous version of this test build you need to delete your MyVideosXX.db**
+
+***
+
+**Enable Repo** - The MediaImport Repo is Installed but disabled.
+* Settings>Addons>My Addons>Addon Repository>repository.mediaimport>_**Enabled**_
+
+**Install the Importer**
+* Settings>Addons>Install from Respository>repository.mediaimport>mediaimport.emby/mediaimport.plex
+     * NB. There are no settings for the addon itself so there is nothing to configure there._
+
+**Add Your Emby/Jellyfin/Plex Server (Media Provider)**
+* Settings>Media Sources>All Media Providers or  Active Media Providers (Either should work).  
+* You should see your server here, sign in and follow instructions in ***Add Libraries (Imports)*** below.
+  
+   * If not, choose Add Provider…,  
+      * then choose **Emby/Plex**, and add the URL of your server (http(s)://ipaddress:port)  
+      * If your server is found, a dialog will pop up allowing you to enter and test your credentials.          
+      * If authenticated, your server will now appear as a provider after the dialog closes. 
+
+**Add Your Libraries (Imports)**  
+
+You should see the media types available there.  
+   * Choose one, a dialog should pop up which allows you to choose what libraries are imported and synchronized.
+   * The default is All, for importing all libraries of that media type.  
+        * However, the setting can be changed to ***Choose...***, enabling you to select which libraries are imported from the multiselect dialog that appears.  
+   * Having selected your library, or libraries, choose Ok.  
+        * Synchronization should begin immediately.
+        * There is also a Synchronize Tab which allows to edit what info is synchronized but the defaults are best be left as is for testing.  
+
+**Play Imported Items**  
+   * You can then return to Kodi’s Home screen and play whatever item has been imported. You do not have to wait for the import process to be completed.
+
+
+
+
 
 # Downloads
 * Build date: January 2 2021
