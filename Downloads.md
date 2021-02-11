@@ -5,6 +5,7 @@ If the links don't work anymore please go to the [official discussion](https://f
 - [Instructions](#instructions)
 - [Downloads](#downloads)
 - [Changelog](#changelog)
+  - [Kodi v19 RC1](#kodi-v19-rc1)
   - [Kodi v19 Beta 2](#kodi-v19-beta-2)
   - [October 8 2020](#october-8-2020)
   - [May 31 2020](#may-31-2020)
@@ -64,18 +65,26 @@ You should see the media types available there.
 
 |Platform|Architectures|
 |---|---|
-|![Windows](images/platforms/windows.png)|~x86~ / [x64](http://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20210102-3c57403e-media_import_19.0b2-Matrix-x64.exe)|
-|![Android](images/platforms/android.png)|[ARMv7a](http://mirrors.kodi.tv/test-builds/android/arm/kodi-20210102-3c57403e-media_import_19.0b2-Matrix-armeabi-v7a.apk) / [ARM64v8a](http://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20210102-3c57403e-media_import_19.0b2-Matrix-arm64-v8a.apk)|
-|![Apple](images/platforms/apple.png)|[OSX](http://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20210102-3c57403e-media_import_19.0b2-Matrix-x86_64.dmg) / [iOS ARM64](http://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20210102-3c57403e-media_import_19.0b2-Matrix-ios64.deb) / ~tvOS~ |
+|![Windows](images/platforms/windows.png)|~x86~ / [x64](http://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20210209-53c6e6bd-media_import_19.0RC1-Matrix_rework-x64.exe)|
+|![Android](images/platforms/android.png)|[ARMv7a](http://mirrors.kodi.tv/test-builds/android/arm/kodi-20210209-53c6e6bd-media_import_19.0RC1-Matrix_rework-armeabi-v7a.apk) / [ARM64v8a](http://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20210209-53c6e6bd-media_import_19.0RC1-Matrix_rework-arm64-v8a.apk)|
+|![Apple](images/platforms/apple.png)|[OSX](http://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20210209-53c6e6bd-media_import_19.0RC1-Matrix_rework-x86_64.dmg) / [iOS ARM64](http://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20210209-53c6e6bd-media_import_19.0RC1-Matrix_rework-ios64.deb) / [tvOS](http://mirrors.kodi.tv/test-builds/darwin/tvos/kodi-20210209-53c6e6bd-media_import_19.0RC1-Matrix_rework-tvos.deb) |
 |![LibreELEC](images/platforms/libreelec.png)| ~RPi~ / ~RPi2~ / ~RPi4~ / ~Generic~ *|
 
 \* Thanks [@Milhouse](https://github.com/MilhouseVH/) for the LibreELEC builds.
 
 # Changelog
+## Kodi v19 RC1
+* Rebased onto [Kodi Matrix RC1](https://github.com/xbmc/xbmc/releases/tag/19.0RC1-Matrix)
+* Reworked and simplified database layout
+* Improved / Fixed removing / cleaning up containers like tvshows, seasons and movie collections / sets (fixes [#68](https://github.com/Montellese/xbmc/issues/68) and [#72](https://github.com/Montellese/xbmc/issues/72))
+* Improved the settings dialog (fixes [#74](https://github.com/Montellese/xbmc/issues/74) and [#75](https://github.com/Montellese/xbmc/issues/75))
+* Added the import protocol next to the media provider (see [#73](https://github.com/Montellese/xbmc/issues/73))
+
 ## Kodi v19 Beta 2
-* Rebased onto [Kodi Matrix Beta 2](https://github.com/Montellese/xbmc/tree/media_import_19.0b2-Matrix)
+* Rebased onto [Kodi Matrix Beta 2](https://github.com/xbmc/xbmc/releases/tag/19.0b2-Matrix)
+
 ## October 8 2020
-* Rebased onto [Kodi Matrix Alpha 2](https://github.com/Montellese/xbmc/tree/media_import_19.0a2-Matrix)
+* Rebased onto [Kodi Matrix Alpha 2](https://github.com/xbmc/xbmc/releases/tag/19.0a2-Matrix)
 
 ## May 31 2020
 * Rebased onto [139b2af53d1856cb62c8207d66202a3d436b5b2b](https://github.com/xbmc/xbmc/commit/139b2af53d1856cb62c8207d66202a3d436b5b2b)
