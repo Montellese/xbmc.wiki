@@ -65,9 +65,9 @@ You should see the media types available there.
 
 |Platform|Architectures|
 |---|---|
-|![Windows](images/platforms/windows.png)|~x86~ / [x64](http://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20210209-53c6e6bd-media_import_19.0RC1-Matrix_rework-x64.exe)|
-|![Android](images/platforms/android.png)|[ARMv7a](http://mirrors.kodi.tv/test-builds/android/arm/kodi-20210209-53c6e6bd-media_import_19.0RC1-Matrix_rework-armeabi-v7a.apk) / [ARM64v8a](http://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20210209-53c6e6bd-media_import_19.0RC1-Matrix_rework-arm64-v8a.apk)|
-|![Apple](images/platforms/apple.png)|[OSX](http://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20210209-53c6e6bd-media_import_19.0RC1-Matrix_rework-x86_64.dmg) / [iOS ARM64](http://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20210209-53c6e6bd-media_import_19.0RC1-Matrix_rework-ios64.deb) / [tvOS](http://mirrors.kodi.tv/test-builds/darwin/tvos/kodi-20210209-53c6e6bd-media_import_19.0RC1-Matrix_rework-tvos.deb) |
+|![Windows](images/platforms/windows.png)|~x86~ / [x64](http://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20210212-8c6ecdc2-media_import_19.0RC1-Matrix_rework-x64.exe)|
+|![Android](images/platforms/android.png)|[ARMv7a](http://mirrors.kodi.tv/test-builds/android/arm/kodi-20210212-8c6ecdc2-media_import_19.0RC1-Matrix_rework-armeabi-v7a.apk) / [ARM64v8a](http://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20210212-8c6ecdc2-media_import_19.0RC1-Matrix_rework-arm64-v8a.apk)|
+|![Apple](images/platforms/apple.png)|[OSX](http://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20210212-8c6ecdc2-media_import_19.0RC1-Matrix_rework-x86_64.dmg) / [iOS ARM64](http://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20210209-53c6e6bd-media_import_19.0RC1-Matrix_rework-ios64.deb) / [tvOS](http://mirrors.kodi.tv/test-builds/darwin/tvos/kodi-20210212-8c6ecdc2-media_import_19.0RC1-Matrix_rework-tvos.deb) |
 |![LibreELEC](images/platforms/libreelec.png)| ~RPi~ / ~RPi2~ / ~RPi4~ / ~Generic~ *|
 
 \* Thanks [@Milhouse](https://github.com/MilhouseVH/) for the LibreELEC builds.
