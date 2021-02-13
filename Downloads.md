@@ -20,7 +20,7 @@ If the links don't work anymore please go to the [official discussion](https://f
 
 # Instructions
 
-:warning: **These builds are based on Kodi Matrix Beta and are considered unstable**
+:warning: **These builds are based on Kodi Matrix Release Candidate and are considered unstable**
 
 :warning: **If you ran a previous version of this test build you need to delete your MyVideosXX.db**
 
