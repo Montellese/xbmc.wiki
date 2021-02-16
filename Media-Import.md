@@ -57,12 +57,9 @@ Add an entry point for Media Import to Settings.xml
 
 `<label>$LOCALIZE[753]</label>`
 
-
 `<onclick>ActivateWindow(MediaSourceBrowser)</onclick>`
 
-
 `<icon>icons/settings/mediasources.png</icon>`
-
 
 `</item>`
 
