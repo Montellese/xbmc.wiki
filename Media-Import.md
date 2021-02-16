@@ -77,3 +77,4 @@ Add two dialogs,
 
 * [DialogMediaImportInfo.xml](https://github.com/Montellese/xbmc/blob/media_import_19.0RC1-Matrix_rework/addons/skin.estuary/xml/DialogMediaImportInfo.xml)
 
+
