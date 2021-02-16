@@ -74,5 +74,7 @@ Add an entry point for Media Import to Settings.xml
 Add two dialogs, 
 
 
+* [MediaSourceBrowser.xml](https://github.com/Montellese/xbmc/blob/media_import_19.0RC1-Matrix_rework/addons/skin.estuary/xml/MediaSourceBrowser.xml) 
 
+* [DialogMediaImportInfo.xml](https://github.com/Montellese/xbmc/blob/media_import_19.0RC1-Matrix_rework/addons/skin.estuary/xml/DialogMediaImportInfo.xml)
 
