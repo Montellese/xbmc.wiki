@@ -47,3 +47,31 @@ Status and progress are periodically reported at the [Kodi forum](https://forum.
 
 # Feature Requests and Bugs
 Feature requests and bugs are tracked as [Github issues](https://github.com/Montellese/xbmc/issues?q=is%3Aopen+is%3Aissue+label%3A%22Component%3A+Media+Import%22).
+
+# Skin Support
+To add support to your skin, you will need to make three (3) changes.
+Add an entry point for Media Import to Settings.xml
+
+`<item>`
+
+`<label>$LOCALIZE[753]</label>`
+
+
+`<onclick>ActivateWindow(MediaSourceBrowser)</onclick>`
+
+
+`<icon>icons/settings/mediasources.png</icon>`
+
+
+`</item>`
+
+
+> 753 is included in strings.po as _**Media sources**_.
+
+> At present there is no mediasources.png. (If you have the skill, one would be appreciated)
+
+Add two dialogs, 
+
+* [MediaSourceBrowser.xml](https://github.com/Montellese/xbmc/blob/media_import_19.0RC1-Matrix_rework/addons/skin.estuary/xml/MediaSourceBrowser.xml) 
+
+* [DialogMediaImportInfo.xml](https://github.com/Montellese/xbmc/blob/media_import_19.0RC1-Matrix_rework/addons/skin.estuary/xml/DialogMediaImportInfo.xml)
