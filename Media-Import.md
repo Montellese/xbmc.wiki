@@ -51,26 +51,20 @@ Feature requests and bugs are tracked as [Github issues](https://github.com/Mont
 
 # Skin Support
 To add support to your skin, you will need to make three (3) changes.
+
 Add an entry point for Media Import to Settings.xml
+```xml
+<item>
+  <label>$LOCALIZE[753]</label>
+  <onclick>ActivateWindow(MediaSourceBrowser)</onclick>
+  <icon>icons/settings/mediasources.png</icon>
+</item>
+```
+> `753` is included in Kodi's `strings.po` as _**Media sources**_
 
-`<item>`
+> At present there is no `mediasources.png`. If you have the skill to create one it would be appreciated!
 
-`<label>$LOCALIZE[753]</label>`
+Add [MediaSourceBrowser.xml](https://github.com/Montellese/xbmc/blob/media_import_19.0RC1-Matrix_rework/addons/skin.estuary/xml/MediaSourceBrowser.xml). 
 
-`<onclick>ActivateWindow(MediaSourceBrowser)</onclick>`
-
-`<icon>icons/settings/mediasources.png</icon>`
-
-`</item>`
-
-> 753 is included in strings.po as _**Media sources**_
-
-> At present there is no mediasources.png. (If you have the skill, one would be appreciated)
-
-Add two dialogs, 
-
-
-* [MediaSourceBrowser.xml](https://github.com/Montellese/xbmc/blob/media_import_19.0RC1-Matrix_rework/addons/skin.estuary/xml/MediaSourceBrowser.xml) 
-
-* [DialogMediaImportInfo.xml](https://github.com/Montellese/xbmc/blob/media_import_19.0RC1-Matrix_rework/addons/skin.estuary/xml/DialogMediaImportInfo.xml)
+Add [DialogMediaImportInfo.xml](https://github.com/Montellese/xbmc/blob/media_import_19.0RC1-Matrix_rework/addons/skin.estuary/xml/DialogMediaImportInfo.xml).
 
