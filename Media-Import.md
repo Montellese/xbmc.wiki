@@ -63,8 +63,7 @@ Add an entry point for Media Import to Settings.xml
 
 `</item>`
 
-
-> 753 is included in strings.po as _**Media sources**_.
+> 753 is included in strings.po as _**Media sources**_
 
 > At present there is no mediasources.png. (If you have the skill, one would be appreciated)
 
