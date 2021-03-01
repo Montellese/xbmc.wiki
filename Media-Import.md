@@ -64,7 +64,7 @@ Add an entry point for Media Import to Settings.xml
 
 > At present there is no `mediasources.png`. If you have the skill to create one it would be appreciated!
 
-Add [MediaSourceBrowser.xml](https://github.com/Montellese/xbmc/commit/885960f9f135058a3f6a68e75e9fe3bf2021a020). 
+Add [MediaSourceBrowser.xml](https://github.com/Montellese/xbmc/commit/9da6f0ddfcc9c0500dac9f2f3e3925109e9f1615). 
 
-Add [DialogMediaImportInfo.xml](https://github.com/Montellese/xbmc/commit/67c204a438bb29669f786c37ecbd8d662ae21999).
+Add [DialogMediaImportInfo.xml](https://github.com/Montellese/xbmc/commit/164ac2687b6e886d2277a9849139252adf83554d).
 
