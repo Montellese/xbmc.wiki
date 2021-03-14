@@ -63,3 +63,6 @@ The following media importer add-ons are available:
          [Setup Instructions](https://github.com/Montellese/xbmc/wiki/Emby-or-Jellyfin-Media-Importer)
 * **mediaimporter.plex** - supports importing media items from Plex  Media Servers.  
          [Source Code](https://github.com/Montellese/mediaimporter.plex)
+
+### Stub media importer
+Use [mediaimporter.stub](https://github.com/Montellese/mediaimporter.stub) as a base to write your own media importer add-on.
