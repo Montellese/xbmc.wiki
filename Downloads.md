@@ -5,6 +5,7 @@ If the links don't work anymore please go to the [official discussion](https://f
 - [Instructions](#instructions)
 - [Downloads](#downloads)
 - [Changelog](#changelog)
+  - [Kodi v19 Performance v2](#kodi-v19-performance-v2)
   - [Kodi v19 Performance](#kodi-v19-performance)
   - [Kodi v19 RC1](#kodi-v19-rc1)
   - [Kodi v19 Beta 2](#kodi-v19-beta-2)
@@ -66,14 +67,18 @@ You should see the media types available there.
 
 |Platform|Architectures|
 |---|---|
-|![Windows](images/platforms/windows.png)|~x86~ / [x64](http://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20210308-ef4daf8d-media_import_19.0-Matrix_performance-x64.exe)|
-|![Android](images/platforms/android.png)|[ARMv7a](http://mirrors.kodi.tv/test-builds/android/arm/kodi-20210308-ef4daf8d-media_import_19.0-Matrix_performance-armeabi-v7a.apk) / [ARM64v8a](http://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20210308-ef4daf8d-media_import_19.0-Matrix_performance-arm64-v8a.apk)|
-|![Apple](images/platforms/apple.png)|[OSX](http://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20210308-ef4daf8d-media_import_19.0-Matrix_performance-x86_64.dmg) / [iOS ARM64](http://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20210308-ef4daf8d-media_import_19.0-Matrix_performance-ios64.deb) / [tvOS](http://mirrors.kodi.tv/test-builds/darwin/tvos/kodi-20210308-ef4daf8d-media_import_19.0-Matrix_performance-tvos.deb) |
+|![Windows](images/platforms/windows.png)|~x86~ / [x64](http://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20210317-ba5200a3-media_import_19.0-Matrix_performance-x64.exe)|
+|![Android](images/platforms/android.png)|[ARMv7a](http://mirrors.kodi.tv/test-builds/android/arm/kodi-20210317-ba5200a3-media_import_19.0-Matrix_performance-armeabi-v7a.apk) / [ARM64v8a](http://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20210317-ba5200a3-media_import_19.0-Matrix_performance-arm64-v8a.apk)|
+|![Apple](images/platforms/apple.png)|[OSX](http://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20210317-ba5200a3-media_import_19.0-Matrix_performance-x86_64.dmg) / ~iOS ARM64~ / [tvOS](http://mirrors.kodi.tv/test-builds/darwin/tvos/kodi-20210317-ba5200a3-media_import_19.0-Matrix_performance-tvos.deb) |
 |![LibreELEC](images/platforms/libreelec.png)| ~RPi~ / ~RPi2~ / ~RPi4~ / ~Generic~ *|
 
 \* Thanks [@Milhouse](https://github.com/MilhouseVH/) for the LibreELEC builds.
 
 # Changelog
+## Kodi v19 Performance v2
+* Small performance improvements to the Python API
+* Major performance improvements (factor 4) to adding actors to the video database (only tested with SQLite!)
+
 ## Kodi v19 Performance
 * Rebased onto [Kodi Matrix](https://github.com/xbmc/xbmc/releases/tag/19.0-Matrix)
 * Greatly improved the performance of adding media items retrieved from a media provider to the database (only tested with SQLite!)
