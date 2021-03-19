@@ -6,3 +6,4 @@
   * [kodi.mediaimporter](kodi.mediaimporter-extension-point)
   * [Emby / Jellyfin](Emby-or-Jellyfin-Media-Importer)
 * [Downloads](Downloads)
+* [FAQ](Frequently Asked Questions)
