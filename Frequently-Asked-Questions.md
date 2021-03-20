@@ -1,4 +1,4 @@
- **For me, MediaImport both is and isn't a solution, and only partly helps with the big picture. It does help with adding items to the library and metadata. However, does it help with transcoding, remote control sessions, external subtitles and playback reporting?**
+**For me, MediaImport both is and isn't a solution, and only partly helps with the big picture. It does help with adding items to the library and metadata. However, does it help with transcoding, remote control sessions, external subtitles and playback reporting?**
 
 * For python add-ons media import is just another extension in Kodi's add-on system. That means that you can combine it with all kinds of other add-on features.
  
