@@ -64,14 +64,14 @@ You should see the media types available there.
 
 
 # Downloads
-* Build date: May 13 2021
+* Build date: August 25 2021
 * [Source code](https://github.com/Montellese/xbmc/tree/media_import_19.1-Matrix)
 
 |Platform|Architectures|
 |---|---|
-|![Windows](images/platforms/windows.png)|~x86~ / [x64](http://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20210523-b2b7aadd-media_import_19.1-Matrix-x64.exe)|
-|![Android](images/platforms/android.png)|[ARMv7a](http://mirrors.kodi.tv/test-builds/android/arm/kodi-20210523-b2b7aadd-media_import_19.1-Matrix-armeabi-v7a.apk) / [ARM64v8a](http://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20210523-b2b7aadd-media_import_19.1-Matrix-arm64-v8a.apk)|
-|![Apple](images/platforms/apple.png)|[OSX](http://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20210523-b2b7aadd-media_import_19.1-Matrix-x86_64.dmg) / [iOS ARM64](http://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20210523-b2b7aadd-media_import_19.1-Matrix-ios64.deb) / [tvOS](http://mirrors.kodi.tv/test-builds/darwin/tvos/kodi-20210523-b2b7aadd-media_import_19.1-Matrix-tvos.deb) |
+|![Windows](images/platforms/windows.png)|~x86~ / [x64](https://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20210812-fb7fc7ae-media_import_19.1-Matrix_cleanup-x64.exe)|
+|![Android](images/platforms/android.png)|[ARMv7a](https://mirrors.kodi.tv/test-builds/android/arm/kodi-20210812-fb7fc7ae-media_import_19.1-Matrix_cleanup-armeabi-v7a.apk) / [ARM64v8a](https://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20210812-fb7fc7ae-media_import_19.1-Matrix_cleanup-arm64-v8a.apk)|
+|![Apple](images/platforms/apple.png)|[OSX](https://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20210812-fb7fc7ae-media_import_19.1-Matrix_cleanup-x86_64.dmg) / [iOS ARM64](https://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20210812-fb7fc7ae-media_import_19.1-Matrix_cleanup-ios64.deb) / [tvOS](https://mirrors.kodi.tv/test-builds/darwin/tvos/kodi-20210812-fb7fc7ae-media_import_19.1-Matrix_cleanup-tvos.deb) |
 |![LibreELEC](images/platforms/libreelec.png)| ~RPi~ / ~RPi2~ / ~RPi4~ / ~Generic~ *|
 
 \* Thanks [@Milhouse](https://github.com/MilhouseVH/) for the LibreELEC builds.
