@@ -5,6 +5,7 @@ If the links don't work anymore please go to the [official discussion](https://f
 - [Instructions](#instructions)
 - [Downloads](#downloads)
 - [Changelog](#changelog)
+  - [Kodi v19.3](#kodi-v193)
   - [Kodi v19.1 Performance](#kodi-v191-performance)
   - [Kodi v19.1](#kodi-v191)
   - [Kodi v19 Performance v2](#kodi-v19-performance-v2)
