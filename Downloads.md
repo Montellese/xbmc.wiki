@@ -66,9 +66,9 @@ You should see the media types available there.
 
 |Platform|Architectures|
 |---|---|
-|![Windows](images/platforms/windows.png)|~x86~ / [x64](https://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20211106-991ce5e2-media_import_19.3-Matrix-x64.exe)|
-|![Android](images/platforms/android.png)|[ARMv7a](https://mirrors.kodi.tv/test-builds/android/arm/kodi-20211106-991ce5e2-media_import_19.3-Matrix-armeabi-v7a.apk) / [ARM64v8a](https://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20211106-991ce5e2-media_import_19.3-Matrix-arm64-v8a.apk)|
-|![Apple](images/platforms/apple.png)|[OSX](https://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20211106-991ce5e2-media_import_19.3-Matrix-x86_64.dmg) / [iOS ARM64](https://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20211106-991ce5e2-media_import_19.3-Matrix-ios64.deb) / [tvOS](https://mirrors.kodi.tv/test-builds/darwin/tvos/kodi-20211106-991ce5e2-media_import_19.3-Matrix-tvos.deb) |
+|![Windows](images/platforms/windows.png)|~x86~ / [x64](https://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20211127-e2d13d32-media_import_19.3-Matrix-x64.exe)|
+|![Android](images/platforms/android.png)|[ARMv7a](https://mirrors.kodi.tv/test-builds/android/arm/kodi-20211127-e2d13d32-media_import_19.3-Matrix-armeabi-v7a.apk) / [ARM64v8a](https://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20211127-e2d13d32-media_import_19.3-Matrix-arm64-v8a.apk)|
+|![Apple](images/platforms/apple.png)|[OSX](https://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20211127-e2d13d32-media_import_19.3-Matrix-x86_64.dmg) / [iOS ARM64](https://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20211127-e2d13d32-media_import_19.3-Matrix-ios64.deb) / [tvOS](https://mirrors.kodi.tv/test-builds/darwin/tvos/kodi-20211127-e2d13d32-media_import_19.3-Matrix-tvos.deb) |
 |![LibreELEC](images/platforms/libreelec.png)| ~RPi~ / ~RPi2~ / ~RPi4~ / ~Generic~ *|
 
 \* Thanks [@Milhouse](https://github.com/MilhouseVH/) for the LibreELEC builds.
