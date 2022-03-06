@@ -5,6 +5,7 @@ If the links don't work anymore please go to the [official discussion](https://f
 - [Instructions](#instructions)
 - [Downloads](#downloads)
 - [Changelog](#changelog)
+  - [Kodi v19.4](#kodi-v194)
   - [Kodi v19.3](#kodi-v193)
   - [Kodi v19.1 Performance](#kodi-v191-performance)
   - [Kodi v19.1](#kodi-v191)
@@ -61,17 +62,21 @@ You should see the media types available there.
    * You can then return to Kodi’s Home screen and play whatever item has been imported. You do not have to wait for the import process to be completed.
 
 # Downloads
-* Build date: August 25 2021
-* [Source code](https://github.com/Montellese/xbmc/tree/media_import_19.1-Matrix)
+* Build date: March 6 2022
+* [Source code](https://github.com/Montellese/xbmc/tree/media_import_19.4-Matrix)
 
 |Platform|Architectures|
 |---|---|
-|![Windows](images/platforms/windows.png)|~x86~ / [x64](https://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20211127-e2d13d32-media_import_19.3-Matrix-x64.exe)|
-|![Android](images/platforms/android.png)|[ARMv7a](https://mirrors.kodi.tv/test-builds/android/arm/kodi-20211127-e2d13d32-media_import_19.3-Matrix-armeabi-v7a.apk) / [ARM64v8a](https://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20211127-e2d13d32-media_import_19.3-Matrix-arm64-v8a.apk)|
-|![Apple](images/platforms/apple.png)|[OSX](https://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20211127-e2d13d32-media_import_19.3-Matrix-x86_64.dmg) / [iOS ARM64](https://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20211127-e2d13d32-media_import_19.3-Matrix-ios64.deb) / [tvOS](https://mirrors.kodi.tv/test-builds/darwin/tvos/kodi-20211127-e2d13d32-media_import_19.3-Matrix-tvos.deb) |
+|![Windows](images/platforms/windows.png)|~x86~ / [x64](https://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20220306-d4420246-media_import_19.4-Matrix-x64.exe)|
+|![Android](images/platforms/android.png)|[ARMv7a](https://mirrors.kodi.tv/test-builds/android/arm/kodi-20220306-d4420246-media_import_19.4-Matrix-armeabi-v7a.apk) / [ARM64v8a](https://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20220306-d4420246-media_import_19.4-Matrix-arm64-v8a.apk)|
+|![Apple](images/platforms/apple.png)|[OSX](https://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20220306-d4420246-media_import_19.4-Matrix-x86_64.dmg) / [iOS ARM64](https://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20220306-d4420246-media_import_19.4-Matrix-ios64.deb) / [tvOS](https://mirrors.kodi.tv/test-builds/darwin/tvos/kodi-20220306-d4420246-media_import_19.4-Matrix-tvos.deb) |
 |![LibreELEC](images/platforms/libreelec.png)| ~RPi~ / ~RPi2~ / ~RPi4~ / ~Generic~ *|
 
 \* Thanks [@Milhouse](https://github.com/MilhouseVH/) for the LibreELEC builds.
+
+# Changelog
+## Kodi v19.4
+* Rebased onto [Kodi 19.4 Matrix](https://github.com/xbmc/xbmc/releases/tag/19.4-Matrix)
 
 # Changelog
 ## Kodi v19.3
