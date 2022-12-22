@@ -70,7 +70,7 @@ You should see the media types available there.
 |---|---|
 |![Windows](images/platforms/windows.png)|~x86~ / [x64](http://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20220915-8afcd5ff-media_import_20.0a2-Nexus-x64.exe)|
 |![Android](images/platforms/android.png)|[ARMv7a](http://mirrors.kodi.tv/test-builds/android/arm/kodi-20221221-8afcd5ff-media_import_20.0a2-Nexus-27503-armeabi-v7a.apk) / [ARM64v8a](http://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20221221-8afcd5ff-media_import_20.0a2-Nexus-25263-arm64-v8a.apk)|
-|![Apple](images/platforms/apple.png)|[OSX](http://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20221221-8afcd5ff-media_import_20.0a2-Nexus-27836-x86_64.dmg) / [iOS ARM64](https://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20220531-7f0801c2-media_import_19.4-Matrix-ios64.deb) / [tvOS](http://mirrors.kodi.tv/test-builds/darwin/tvos/kodi-20221221-8afcd5ff-media_import_20.0a2-Nexus-12425-tvos.deb) |
+|![Apple](images/platforms/apple.png)|[OSX](http://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20221221-8afcd5ff-media_import_20.0a2-Nexus-27836-x86_64.dmg) / [iOS ARM64](http://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20221222-8afcd5ff-media_import_20.0a2-Nexus-21422-ios64.deb) / [tvOS](http://mirrors.kodi.tv/test-builds/darwin/tvos/kodi-20221221-8afcd5ff-media_import_20.0a2-Nexus-12425-tvos.deb) |
 |![LibreELEC](images/platforms/libreelec.png)| ~RPi~ / ~RPi2~ / ~RPi4~ / ~Generic~ *|
 
 \* Thanks [@Milhouse](https://github.com/MilhouseVH/) for the LibreELEC builds.
