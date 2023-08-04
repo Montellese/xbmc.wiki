@@ -5,6 +5,7 @@ If the links don't work anymore please go to the [official discussion](https://f
 - [Instructions](#instructions)
 - [Downloads](#downloads)
 - [Changelog](#changelog)
+  - [Kodi v20.2](#kodi-v202)
   - [Kodi v20 Alpha 2](#kodi-v20-alpha-2)
   - [Kodi v19.4](#kodi-v194)
   - [Kodi v19.3](#kodi-v193)
@@ -68,20 +69,23 @@ You should see the media types available there.
 
 |Platform|Architectures|
 |---|---|
-|![Windows](images/platforms/windows.png)|~x86~ / [x64](http://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20220915-8afcd5ff-media_import_20.0a2-Nexus-x64.exe)|
-|![Android](images/platforms/android.png)|[ARMv7a](http://mirrors.kodi.tv/test-builds/android/arm/kodi-20221221-8afcd5ff-media_import_20.0a2-Nexus-27503-armeabi-v7a.apk) / [ARM64v8a](http://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20221221-8afcd5ff-media_import_20.0a2-Nexus-25263-arm64-v8a.apk)|
-|![Apple](images/platforms/apple.png)|[OSX](http://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20221221-8afcd5ff-media_import_20.0a2-Nexus-27836-x86_64.dmg) / [iOS ARM64](http://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20221222-8afcd5ff-media_import_20.0a2-Nexus-21422-ios64.deb) / [tvOS](http://mirrors.kodi.tv/test-builds/darwin/tvos/kodi-20221221-8afcd5ff-media_import_20.0a2-Nexus-12425-tvos.deb) |
+|![Windows](images/platforms/windows.png)|~x86~ / [x64](http://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20230716-ebcbe566-media_import_20.2-Nexus-x64.exe)|
+|![Android](images/platforms/android.png)|[ARMv7a](http://mirrors.kodi.tv/test-builds/android/arm/kodi-20230716-b5af841e-media_import_20.2-Nexus-armeabi-v7a.apk) / [ARM64v8a](http://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20230716-b5af841e-media_import_20.2-Nexus-arm64-v8a.apk)|
+|![Apple](images/platforms/apple.png)|[OSX](http://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20230716-b5af841e-media_import_20.2-Nexus-30655-x86_64.dmg) / [iOS ARM64](http://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20230716-b5af841e-media_import_20.2-Nexus-209-ios64.deb) / [tvOS](http://mirrors.kodi.tv/test-builds/darwin/tvos/kodi-20230716-b5af841e-media_import_20.2-Nexus-15164-tvos.deb) |
 |![LibreELEC](images/platforms/libreelec.png)| ~RPi~ / ~RPi2~ / ~RPi4~ / ~Generic~ *|
 
 \* Thanks [@Milhouse](https://github.com/MilhouseVH/) for the LibreELEC builds.
 
 # Changelog
+## Kodi v20.2
+* Rebased onto [Kodi 20.2 Nexus](https://github.com/xbmc/xbmc/releases/tag/20.2-Nexus)
+
 ## Kodi v20 Alpha 2
 * Rebased onto []
+
 ## Kodi v19.4
 * Rebased onto [Kodi 19.4 Matrix](https://github.com/xbmc/xbmc/releases/tag/19.4-Matrix)
 
-# Changelog
 ## Kodi v19.3
 * Rebased onto [Kodi 19.3 Matrix](https://github.com/xbmc/xbmc/releases/tag/19.3-Matrix)
 
