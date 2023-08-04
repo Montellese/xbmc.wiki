@@ -64,7 +64,7 @@ You should see the media types available there.
    * You can then return to Kodi’s Home screen and play whatever item has been imported. You do not have to wait for the import process to be completed.
 
 # Downloads
-* Build date: December 21 2022
+* Build date: July 16, 2023
 * [Source code](https://github.com/Montellese/xbmc/tree/media_import_20.0a2-Nexus)
 
 |Platform|Architectures|
