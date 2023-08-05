@@ -72,9 +72,9 @@ You should see the media types available there.
 |![Windows](images/platforms/windows.png)|~x86~ / [x64](http://mirrors.kodi.tv/test-builds/windows/win64/KodiSetup-20230716-ebcbe566-media_import_20.2-Nexus-x64.exe)|
 |![Android](images/platforms/android.png)|[ARMv7a](http://mirrors.kodi.tv/test-builds/android/arm/kodi-20230716-b5af841e-media_import_20.2-Nexus-armeabi-v7a.apk) / [ARM64v8a](http://mirrors.kodi.tv/test-builds/android/arm64-v8a/kodi-20230716-b5af841e-media_import_20.2-Nexus-arm64-v8a.apk)|
 |![Apple](images/platforms/apple.png)|[OSX](http://mirrors.kodi.tv/test-builds/osx/x86_64/kodi-20230716-b5af841e-media_import_20.2-Nexus-30655-x86_64.dmg) / [iOS ARM64](http://mirrors.kodi.tv/test-builds/darwin/ios-arm64/kodi-20230716-b5af841e-media_import_20.2-Nexus-209-ios64.deb) / [tvOS](http://mirrors.kodi.tv/test-builds/darwin/tvos/kodi-20230716-b5af841e-media_import_20.2-Nexus-15164-tvos.deb) |
-|![LibreELEC](images/platforms/libreelec.png)| ~RPi~ / ~RPi2~ / ~RPi4~ / [Generic](https://drive.google.com/file/d/1u9G15A4-hrJrDcFPtEkffKQwNfjClw7o/view?usp=sharing) /[Generic-Legacy](http://drive.google.com/file/d/1erbGYOcPTAwHzTPEPgZxuVZo6Zo6ukXo/view?usp=sharing) *| *|
+|![LibreELEC](images/platforms/libreelec.png)| ~RPi~ / ~RPi2~ / [RPi4](https://drive.google.com/file/d/1Oz3pZmtdtguSPG8c_AVo4EWEo9f_AQVn/view?usp=sharing) / [Generic](https://drive.google.com/file/d/1u9G15A4-hrJrDcFPtEkffKQwNfjClw7o/view?usp=sharing) /[Generic-Legacy](http://drive.google.com/file/d/1erbGYOcPTAwHzTPEPgZxuVZo6Zo6ukXo/view?usp=sharing) *| *|
 
-\* Thanks [@Milhouse](https://github.com/MilhouseVH/) for the LibreELEC builds.
+\* LibreELEC builds.
 
 # Changelog
 ## Kodi v20.2
