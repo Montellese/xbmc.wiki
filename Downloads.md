@@ -28,7 +28,7 @@ If the links don't work anymore please go to the [official discussion](https://f
 
 # Instructions
 
-:warning: **These builds are based on Kodi Matrix 19.1 and are considered unstable**
+:warning: **These builds are based on Kodi Matrix 20.2 and are considered unstable**
 
 :warning: **If you ran a previous version of this test build you need to delete your MyVideosXX.db**
 
