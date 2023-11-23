@@ -33,17 +33,31 @@ If the links don't work anymore please go to the [official discussion](https://f
 :warning: **If you ran a previous version of this test build you need to delete your MyVideosXX.db**
 
 ***
+**# For UPnP Sharing**
+
+* Settings>Services>UPnP/DNLA  
+  * Enable UPnP Support  (Both Machines)
+* Import media items from UPnP Servers
+  * Enable  (Client)
+* Then add your imports
+  * Settings>Media Sources (Client)
+
+
+***
+
+**# For Media Server Imports**
 
 **Enable Repo** - The MediaImport Repo is Installed but disabled.
-* Settings>Addons>My Addons>Addon Repository>repository.mediaimport>_**Enabled**_
+  * Settings>Addons>My Addons>Addon Repository>repository.mediaimport>_
+    * Enable
 
 **Install the Importer**
-* Settings>Addons>Install from Respository>repository.mediaimport>mediaimport.emby/mediaimport.plex
+  * Settings>Addons>Install from Respository>repository.mediaimport>mediaimport.emby/mediaimport.plex
      * NB. There are no settings for the addon itself so there is nothing to configure there._
 
 **Add Your Media Provider** (Emby/Jellyfin/Plex Server)
-* Settings>Media Sources>All Media Providers or  Active Media Providers (Either should work).  
-* You should see your server here, sign in and follow instructions in ***Add Libraries (Imports)*** below.
+  * Settings>Media Sources>All Media Providers or  Active Media Providers (Either should work).  
+   * You should see your server here, sign in and follow instructions in ***Add Libraries (Imports)*** below.
   
    * If not, choose Add Provider…,  
       * then choose **Emby/Plex**, and add the URL of your server (http(s)://ipaddress:port)  
