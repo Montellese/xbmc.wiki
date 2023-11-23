@@ -36,9 +36,13 @@ If the links don't work anymore please go to the [official discussion](https://f
 **# For UPnP Sharing**
 
 * Settings>Services>UPnP/DNLA  
-  * Enable UPnP Support  (Both Machines)
-* Import media items from UPnP Servers
-  * Enable  (Client)
+  * Enable UPnP Support
+    * Enable (Both Machines)
+  * Share my libraries
+    * Enable (Server)
+  * Import media items from UPnP Servers
+    * Enable  (Client)
+
 * Then add your imports
   * Settings>Media Sources (Client)
 
